@@ -30,8 +30,6 @@ public class TesterForme {
 		}else {
 			System.out.println("I due quadrati sono diversi");
 		}
-		
-
 		q1.metodoNuovo();
 	}
 }

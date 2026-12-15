@@ -11,6 +11,7 @@ public interface Calcolabile {
 	//metodi astratti
 	double calcolaArea();
 	
+	
 	//sviluppa il perimetro sotto formato double di varie figure.
 	//@params {lati} numero di lati del poligono. Se non forniti rivolgersi al metodo calcolaPerimetro a firma vuota. 
 	//Ovviamente anche i metodi che non mi servono devono essere implementati dalla classe che implementa l'interfaccia. --> Interfacce precise, pochi metodi, verticali (molto specifiche)

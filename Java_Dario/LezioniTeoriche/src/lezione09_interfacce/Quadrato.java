@@ -12,8 +12,11 @@ public class Quadrato extends Rettangolo implements Comparable<Quadrato>{
 
 	//Il metodo compareTo (Quadrato altroQuadrato) restituisce un valore
 	//< 0 se Quadrato viene creato prima di altroQuadrato
-	//= 0 se Quadrato è uguale ad altroQuadrato
+	//= 0 se Quadrato è uguale ad altroQuadrato (caso particolare di uguaglianza)
 	//> 0 se Quadrato viene creato dopo di altroQuadrato
+	//Il metodo compareTo mi permette di ordinare gli oggetti 
+	
+	
 	
 	@Override
 	public int compareTo(Quadrato altroQuadrato) {

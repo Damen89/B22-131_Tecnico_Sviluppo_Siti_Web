@@ -1,6 +1,6 @@
 package lezione09_interfacce;
 
-public interface Presentabile {
+public interface Presentabile{
 
 	//Da Java8 e tutte le versioni successive è possibile dichiarare delle variabili di istanza in un'interfaccia. Queste variabili sono di default public static final
 	
