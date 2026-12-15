@@ -57,6 +57,10 @@ public class Playlist {
 		if(isPiena()) {
 			return false;
 		}
+		
+		if(canzoni.contains(canzone)) { //Qui usa equals
+			return false;
+		}
 		return canzoni.add(canzone);
 
 	}

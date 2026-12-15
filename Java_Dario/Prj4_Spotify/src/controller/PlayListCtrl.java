@@ -26,6 +26,7 @@ public class PlayListCtrl {
 	
 	public void caricaCanzoniAMano() {
 		Canzone raccolta[] = {
+			new Canzone("Titolo Prova", "Artista di Prova", 180, Genere.CLASSICA),
 			new Canzone("Titolo Prova", "Artista di Prova", 180, Genere.CLASSICA)
 		};
 		

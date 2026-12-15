@@ -1,6 +1,8 @@
 package model;
 
-public abstract class Brano implements Riproducibile, Comparable<Brano>{
+import java.util.Objects;
+
+public abstract class Brano implements Riproducibile{
 	
 	private static int contatore = 0;
 	
@@ -10,8 +12,8 @@ public abstract class Brano implements Riproducibile, Comparable<Brano>{
 	
 	public Brano(String titolo, int durataSecondi) {
 		this.id = ++contatore;
-		this.titolo = titolo;
-		this.durataSecondi = durataSecondi;
+		setTitolo(titolo);
+		setDurata(durataSecondi);
 	}
 
 	public int getId() {return id;}
@@ -48,23 +50,25 @@ public abstract class Brano implements Riproducibile, Comparable<Brano>{
 		return "Stai riproducendo: " + titolo;
 	}
 
+	
+	//DUe brani sono identici se hanno stesso titolo e stessa durata
 	@Override
-	public int compareTo(Brano altroBrano) {
-		if(this.titolo.equals(altroBrano.titolo)) {
-			if(this.durataSecondi == altroBrano.durataSecondi) {
-				return 0;
-			}
-		}
-		return 1;
+	public boolean equals(Object o) {
+		if(this == o) {return true;} 
+		if(!(o instanceof Brano)) {return false;}
+		Brano altro = (Brano) o;
+		return this.titolo.equals(altro.titolo) && (this.durataSecondi == altro.durataSecondi);
+	}
+	
+	//due brani sono identici se hanno lo stesso hashcode
+	@Override
+	public int hashCode() {
+		//Att: bisogna fare l'import di Objects
+		return Objects.hash(titolo, durataSecondi);
 	}
 
 	@Override
 	public String toString() {
 		return "Brano [id=" + id + ", titolo=" + titolo + ", durata=" + durataFormattata() + "]";
 	}
-	
-	
-	
-	
-	
 }
