@@ -1,6 +1,6 @@
 package model;
 
-public class Podcast extends Brano {
+public class Podcast extends Brano{
 
 	private String conduzione;
 	private int episodio;

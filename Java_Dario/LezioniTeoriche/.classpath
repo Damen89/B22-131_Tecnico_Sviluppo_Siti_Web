@@ -6,5 +6,7 @@
 		</attributes>
 	</classpathentry>
 	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="src" path="lezione12_jdbc_dao"/>
+	<classpathentry kind="lib" path="C:/Users/TEACHER/Documents/GitHub/B22-131_Tecnico_Sviluppo_Siti_Web/mysql-connector-j-26.10.0.zip"/>
 	<classpathentry kind="output" path="bin"/>
 </classpath>
