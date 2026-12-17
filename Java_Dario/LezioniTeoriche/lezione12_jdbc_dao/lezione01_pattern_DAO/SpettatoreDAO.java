@@ -5,6 +5,10 @@ import java.util.List;
 //Il DAO (Data Access Object) deve essere un'interfaccia contenente tutti i metodi per svolgere il CRUD (Create Read Update Delete)
 public interface SpettatoreDAO {
 	
+	String GET_ALL = "Select * from spettatori";
+	String GET_SPETT_BY_NUMBIGL = "Select * from spettatori where numero_biglietto=?";
+	
+	
 	List<Spettatore> getAllSpettatori(); //Read
 	Spettatore getSpettatoreByNumeroBiglietto(int numeroBiglietto); //Read
 	void addSpettatore(Spettatore spett); //Create
