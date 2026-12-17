@@ -27,7 +27,7 @@ public class Main {
 		
 	
 		System.out.println("=== Ricerca Spettatore per Numero Biglietto ===");
-		System.out.println(spettDAO.getSpettatoreByNumeroBiglietto(1003));
+		System.out.println(spettDAO.getSpettatoreByNumeroBiglietto(1020));
 		
 	}
 }

@@ -7,6 +7,9 @@ public class Spettatore {
 	private String email;
 	private int numeroBiglietto;
 	
+	
+
+	public Spettatore() {}
 
 	public Spettatore(String nome, String email, int numeroBiglietto) {
 		this.nome = nome;
@@ -19,6 +22,20 @@ public class Spettatore {
 	public String getEmail() {return email;}
 
 	public int getNumeroBiglietto() {return numeroBiglietto;}
+	
+	
+
+	public void setNome(String nome) {
+		this.nome = nome;
+	}
+
+	public void setEmail(String email) {
+		this.email = email;
+	}
+
+	public void setNumeroBiglietto(int numeroBiglietto) {
+		this.numeroBiglietto = numeroBiglietto;
+	}
 
 	@Override
 	public String toString() {

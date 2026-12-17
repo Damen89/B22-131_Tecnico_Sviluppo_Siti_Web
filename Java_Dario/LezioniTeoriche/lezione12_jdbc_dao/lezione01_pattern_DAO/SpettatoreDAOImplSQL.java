@@ -56,7 +56,11 @@ public class SpettatoreDAOImplSQL implements SpettatoreDAO{
 			this.rs = this.ps.executeQuery();
 			
 			if(rs.next()) {
-				spett = new Spettatore(rs.getString("nome"), rs.getString("email"), rs.getInt("numero_biglietto"));
+//				spett = new Spettatore(rs.getString("nome"), rs.getString("email"), rs.getInt("numero_biglietto"));
+				spett = new Spettatore();
+				spett.setNome(rs.getString("nome"));
+				spett.setEmail(rs.getString("email"));
+				spett.setNumeroBiglietto(rs.getInt("numero_biglietto"));
 			}
 			
 		} catch (SQLException e) {
@@ -70,6 +74,15 @@ public class SpettatoreDAOImplSQL implements SpettatoreDAO{
 	@Override
 	public void addSpettatore(Spettatore spett) {
 		// TODO Auto-generated method stub
+		try {
+			this.ps = this.connessione.getConn().prepareStatement(ADD);
+			
+			
+			
+		} catch (SQLException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
 		
 	}
 

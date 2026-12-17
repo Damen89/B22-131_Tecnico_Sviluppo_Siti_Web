@@ -7,6 +7,7 @@ public interface SpettatoreDAO {
 	
 	String GET_ALL = "Select * from spettatori";
 	String GET_SPETT_BY_NUMBIGL = "Select * from spettatori where numero_biglietto=?";
+	String ADD = "insert into spettatori (nome, email, numero_biglietto) values (?,?,?)";
 	
 	
 	List<Spettatore> getAllSpettatori(); //Read
